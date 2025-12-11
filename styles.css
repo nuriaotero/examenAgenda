@@ -1,0 +1,172 @@
+/* ======= RESET GENERAL ======= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+    padding: 20px;
+}
+
+/* ======= TÍTULOS ======= */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+/* ======= TABLAS ======= */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+th {
+    background: #34495e;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 14px 10px;
+    font-size: 14px;
+}
+
+td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+tr:hover {
+    background: #f0f4f8;
+}
+
+/* ======= BOTONES ======= */
+a, button {
+    text-decoration: none;
+    padding: 8px 14px;
+    border: 2px solid black;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.25s;
+}
+
+.btn {
+    display: inline-block;
+}
+
+.btn-primary {
+    background: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #2980b9;
+}
+
+.btn-success {
+    background: #2ecc71;
+    color: white;
+}
+
+.btn-success:hover {
+    background: #27ae60;
+}
+
+.btn-warning {
+    background: #f1c40f;
+    color: #333;
+}
+
+.btn-warning:hover {
+    background: #d4ac0d;
+}
+
+.btn-danger {
+    background: #e74c3c;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #c0392b;
+}
+
+/* Botón centrado */
+.action-center {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ======= FORMULARIOS ======= */
+form {
+    width: 450px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+form label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+    color: #34495e;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 4px rgba(52, 152, 219, 0.4);
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+/* ======= MENSAJES ======= */
+.msg-success {
+    background: #2ecc71;
+    padding: 12px;
+    border-radius: 6px;
+    color: white;
+    width: 450px;
+    margin: 10px auto;
+    text-align: center;
+}
+
+.msg-error {
+    background: #e74c3c;
+    padding: 12px;
+    border-radius: 6px;
+    color: white;
+    width: 450px;
+    margin: 10px auto;
+    text-align: center;
+}
+
+/* ======= FOOTER ======= */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+}
